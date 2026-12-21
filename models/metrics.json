@@ -1,0 +1,84 @@
+{
+  "train_size": 760,
+  "test_size": 190,
+  "stats": {
+    "total_rows": 1000,
+    "labeled_rows": 950,
+    "missing_target_rows": 50,
+    "approval_rate": 0.3136842105263158
+  },
+  "metrics": {
+    "Gaussian Naive Bayes (Engineered)": {
+      "precision": 0.8269230769230769,
+      "recall": 0.7166666666666667,
+      "f1": 0.7678571428571429,
+      "accuracy": 0.8631578947368421,
+      "confusion_matrix": [
+        [
+          121,
+          9
+        ],
+        [
+          17,
+          43
+        ]
+      ],
+      "engineered": true,
+      "description": "Gaussian Naive Bayes trained with squared DTI_Ratio and Credit_Score features (matching the notebook's feature engineering experiment)."
+    },
+    "Gaussian Naive Bayes": {
+      "precision": 0.86,
+      "recall": 0.7166666666666667,
+      "f1": 0.7818181818181819,
+      "accuracy": 0.8736842105263158,
+      "confusion_matrix": [
+        [
+          123,
+          7
+        ],
+        [
+          17,
+          43
+        ]
+      ],
+      "engineered": false,
+      "description": "Gaussian Naive Bayes trained on all baseline applicant and loan features."
+    },
+    "Logistic Regression": {
+      "precision": 0.8545454545454545,
+      "recall": 0.7833333333333333,
+      "f1": 0.8173913043478261,
+      "accuracy": 0.8894736842105263,
+      "confusion_matrix": [
+        [
+          122,
+          8
+        ],
+        [
+          13,
+          47
+        ]
+      ],
+      "engineered": false,
+      "description": "Regularized linear classifier offering strong recall, F1, and calibrated probabilities."
+    },
+    "KNN (n_neighbors=5)": {
+      "precision": 0.6122448979591837,
+      "recall": 0.5,
+      "f1": 0.5504587155963303,
+      "accuracy": 0.7421052631578947,
+      "confusion_matrix": [
+        [
+          111,
+          19
+        ],
+        [
+          30,
+          30
+        ]
+      ],
+      "engineered": false,
+      "description": "Instance-based K-Nearest Neighbors classifier using standardized feature distances."
+    }
+  }
+}
